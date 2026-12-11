@@ -1,9 +1,10 @@
 // Phone Dies at 1%: One-Line Joke Contest — make.fun entry.
 // Writes this entry's text to /output/entry.txt.
-// Craft note:
+// Craft note (revision):
 // The turn is the role change from computer to hostage negotiator, with the
 // concrete choice (photo or text) and the charger placed cruelly across the
-// room.
+// room. The em-dash ultimatum keeps the negotiator voice; a plain "or" list
+// would flatten the threat.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
